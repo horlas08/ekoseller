@@ -1,0 +1,1 @@
+final nairaCode = "U+20a6";
